@@ -3,6 +3,7 @@ node_modules/
 
 # Build output
 dist/
+dist-ssr/
 build/
 
 # Environment variables and secrets
@@ -36,3 +37,4 @@ supabase/.temp/
 coverage/
 playwright-report/
 test-results/
+*.tsbuildinfo
