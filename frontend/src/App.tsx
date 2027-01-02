@@ -6,7 +6,6 @@ type Theme = 'light' | 'dark'
 function App() {
   const [theme, setTheme] = useState<Theme>(() => {
     const savedTheme = localStorage.getItem('tripynation-theme')
-
     return savedTheme === 'dark' ? 'dark' : 'light'
   })
 
@@ -39,21 +38,11 @@ function App() {
           textAlign: 'center',
         }}
       >
-        <h1
-          style={{
-            fontSize: 'var(--font-page)',
-            margin: '0 0 12px',
-          }}
-        >
+        <h1 style={{ fontSize: 'var(--font-page)', margin: '0 0 12px' }}>
           TRIPYNation
         </h1>
 
-        <p
-          style={{
-            color: 'var(--text-secondary)',
-            fontSize: 'var(--font-body)',
-          }}
-        >
+        <p style={{ color: 'var(--text-secondary)', fontSize: 'var(--font-body)' }}>
           Your Journey starts here.
         </p>
 
